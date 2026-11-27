@@ -1,0 +1,48 @@
+{
+  "type": "git-store-index",
+  "version": 1,
+  "generatedAt": "2026-11-27T17:12:22.796Z",
+  "commit": "e81327e0f896d67d6c95877070efc73b7525494c",
+  "folders": {
+    "drills": [
+      {
+        "name": "cmwqwh9cdhv51.json",
+        "path": "drills/cmwqwh9cdhv51.json",
+        "sha": "d6eca85f77fcc6a9bb90efd7a6b46282581987b4",
+        "size": 3831
+      },
+      {
+        "name": "cmwrz1eq5ghc8.json",
+        "path": "drills/cmwrz1eq5ghc8.json",
+        "sha": "e5c2d532519c35ad34b1a92a4c1ed2b5e1e2f92a",
+        "size": 4408
+      },
+      {
+        "name": "cmwthbx7na14j.json",
+        "path": "drills/cmwthbx7na14j.json",
+        "sha": "66ff1243c025fb4f2f2bdfdf1856456ad8c8faec",
+        "size": 2086
+      },
+      {
+        "name": "cmwz5zvf1sg59.json",
+        "path": "drills/cmwz5zvf1sg59.json",
+        "sha": "6c05448ff3243ce7f56654d5e3248bb9d099873e",
+        "size": 3998
+      },
+      {
+        "name": "cmwz65ntxpsoi.json",
+        "path": "drills/cmwz65ntxpsoi.json",
+        "sha": "dd737376cfab1091a4c6719e9022fac705bb08b7",
+        "size": 3535
+      }
+    ],
+    "plans": [
+      {
+        "name": "demo-practice.json",
+        "path": "plans/demo-practice.json",
+        "sha": "15f454e7149e495875af827afe6347156d6bcf3a",
+        "size": 1439
+      }
+    ]
+  }
+}
