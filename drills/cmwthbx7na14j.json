@@ -1,0 +1,136 @@
+{
+  "type": "ultimate-playbook-drill",
+  "version": 1,
+  "id": "cmwthbx7na14j",
+  "name": "Iso (5)",
+  "kind": "Drill",
+  "summary": "",
+  "disc": "pv9zbm0",
+  "field": "full",
+  "format": 7,
+  "force": "right",
+  "players": [
+    {
+      "id": "pv9zbm0",
+      "team": "O",
+      "label": "2",
+      "at": [
+        27.5,
+        31
+      ]
+    },
+    {
+      "id": "pyt9tpj",
+      "team": "O",
+      "label": "3",
+      "at": [
+        52.5,
+        18
+      ]
+    },
+    {
+      "id": "phwhc0n",
+      "team": "O",
+      "label": "4",
+      "at": [
+        76.5,
+        3
+      ]
+    },
+    {
+      "id": "ppo115s",
+      "team": "O",
+      "label": "5",
+      "at": [
+        76.5,
+        34
+      ]
+    },
+    {
+      "id": "ppsx596",
+      "team": "O",
+      "label": "1",
+      "at": [
+        27,
+        3.5
+      ]
+    },
+    {
+      "id": "dpv9zbm0",
+      "team": "D",
+      "follow": "pv9zbm0",
+      "offset": [
+        1.9,
+        -1.8
+      ],
+      "lag": 0.12
+    },
+    {
+      "id": "dpyt9tpj",
+      "team": "D",
+      "follow": "pyt9tpj",
+      "offset": [
+        -1.4,
+        2.1
+      ],
+      "lag": 0.35
+    },
+    {
+      "id": "dphwhc0n",
+      "team": "D",
+      "follow": "phwhc0n",
+      "offset": [
+        -1.4,
+        2.1
+      ],
+      "lag": 0.35
+    },
+    {
+      "id": "dppo115s",
+      "team": "D",
+      "follow": "ppo115s",
+      "offset": [
+        -1.4,
+        2.1
+      ],
+      "lag": 0.35
+    },
+    {
+      "id": "dppsx596",
+      "team": "D",
+      "follow": "ppsx596",
+      "offset": [
+        0.6,
+        3.1
+      ],
+      "lag": 0.35
+    }
+  ],
+  "steps": [
+    {
+      "title": "",
+      "note": "",
+      "dur": null,
+      "moves": {
+        "pyt9tpj": {
+          "path": [
+            38.5,
+            31.5,
+            31.5,
+            17.5
+          ]
+        }
+      },
+      "throw": {
+        "from": "pv9zbm0",
+        "to": "pyt9tpj",
+        "type": "over",
+        "curve": -0.1,
+        "fake": "up",
+        "grip": "hammer"
+      }
+    }
+  ],
+  "createdAt": 1795451273699,
+  "updatedAt": 1795451296069
+}

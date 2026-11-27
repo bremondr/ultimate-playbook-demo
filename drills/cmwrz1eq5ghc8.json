@@ -1,0 +1,268 @@
+{
+  "type": "ultimate-playbook-drill",
+  "version": 1,
+  "id": "cmwrz1eq5ghc8",
+  "name": "Angel",
+  "kind": "Drill",
+  "summary": "",
+  "disc": "p3d18ks",
+  "field": "full",
+  "format": 7,
+  "force": "right",
+  "players": [
+    {
+      "id": "p42rwyp",
+      "team": "O",
+      "label": "1",
+      "at": [
+        51.5,
+        5
+      ]
+    },
+    {
+      "id": "pgloys0",
+      "team": "O",
+      "label": "2",
+      "at": [
+        55,
+        5
+      ]
+    },
+    {
+      "id": "pav6hfj",
+      "team": "O",
+      "label": "3",
+      "at": [
+        58.5,
+        5
+      ]
+    },
+    {
+      "id": "pe71uie",
+      "team": "O",
+      "label": "4",
+      "at": [
+        62,
+        5
+      ]
+    },
+    {
+      "id": "p4jei2m",
+      "team": "O",
+      "label": "5",
+      "at": [
+        51,
+        26
+      ]
+    },
+    {
+      "id": "p9l5t5r",
+      "team": "O",
+      "label": "6",
+      "at": [
+        54.5,
+        26
+      ]
+    },
+    {
+      "id": "phzxsjz",
+      "team": "O",
+      "label": "7",
+      "at": [
+        58,
+        26
+      ]
+    },
+    {
+      "id": "p3d18ks",
+      "team": "O",
+      "label": "8",
+      "at": [
+        62,
+        26
+      ]
+    },
+    {
+      "id": "pyx1ue7",
+      "team": "D",
+      "face": "angle",
+      "angle": 220,
+      "mark": {
+        "mode": "handler",
+        "order": [
+          "pe71uie",
+          "pav6hfj",
+          "pgloys0",
+          "p42rwyp"
+        ],
+        "force": "left"
+      }
+    },
+    {
+      "id": "p178jtd",
+      "team": "D",
+      "face": "angle",
+      "angle": 137,
+      "mark": {
+        "mode": "handler",
+        "order": [
+          "p3d18ks",
+          "phzxsjz",
+          "p9l5t5r",
+          "p4jei2m"
+        ],
+        "force": "right"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": "",
+      "note": "",
+      "dur": null,
+      "moves": {
+        "pe71uie": {
+          "path": [
+            74,
+            25.5
+          ]
+        }
+      },
+      "throw": {
+        "from": "p3d18ks",
+        "to": "pe71uie",
+        "type": "bent",
+        "curve": 0.14,
+        "grip": "fh"
+      }
+    },
+    {
+      "title": "",
+      "note": "",
+      "dur": null,
+      "moves": {
+        "p3d18ks": {
+          "path": [
+            73.5,
+            5.5
+          ]
+        }
+      },
+      "throw": {
+        "from": "pe71uie",
+        "to": "p3d18ks",
+        "type": "bent",
+        "curve": 0.14,
+        "grip": "fh"
+      }
+    },
+    {
+      "title": "",
+      "note": "",
+      "dur": null,
+      "moves": {
+        "p3d18ks": {
+          "path": [
+            59.5,
+            1.5,
+            51,
+            2.5,
+            47.5,
+            5.5
+          ]
+        },
+        "pe71uie": {
+          "path": [
+            56,
+            32,
+            47,
+            26
+          ]
+        }
+      },
+      "throw": {
+        "from": "p3d18ks",
+        "to": "pav6hfj",
+        "type": "bent",
+        "curve": 0.14,
+        "grip": "fh"
+      }
+    },
+    {
+      "title": "",
+      "note": "Timing the throws correctly \nPlacing the throws in the correct space\nUsing the correct throw to go around defense",
+      "dur": null,
+      "moves": {
+        "phzxsjz": {
+          "path": [
+            75,
+            6
+          ]
+        }
+      },
+      "throw": {
+        "from": "pav6hfj",
+        "to": "phzxsjz",
+        "type": "bent",
+        "curve": -0.14,
+        "grip": "bh"
+      }
+    },
+    {
+      "title": "",
+      "note": "",
+      "dur": null,
+      "moves": {
+        "pav6hfj": {
+          "path": [
+            75,
+            26
+          ]
+        }
+      },
+      "throw": {
+        "from": "phzxsjz",
+        "to": "pav6hfj",
+        "type": "straight",
+        "curve": 0,
+        "grip": "bh"
+      }
+    },
+    {
+      "title": "",
+      "note": "",
+      "dur": null,
+      "moves": {
+        "pav6hfj": {
+          "path": [
+            57.5,
+            29.5,
+            46.5,
+            29.5,
+            43.5,
+            25.5
+          ]
+        },
+        "phzxsjz": {
+          "path": [
+            56,
+            1.5,
+            47.5,
+            2.5,
+            43.5,
+            5.5
+          ]
+        }
+      },
+      "throw": {
+        "from": "pav6hfj",
+        "to": "p9l5t5r",
+        "type": "bent",
+        "curve": -0.14,
+        "grip": "bh"
+      }
+    }
+  ],
+  "createdAt": 1795360083917,
+  "updatedAt": 1795360115022
+}

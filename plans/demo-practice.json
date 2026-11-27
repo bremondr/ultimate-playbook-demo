@@ -2,8 +2,8 @@
   "type": "ultimate-playbook-plan",
   "version": 1,
   "id": "demo-practice",
-  "name": "Demo practice: throwing and stack offense",
-  "note": "A 90-minute practice built from the demo drills: warm up, throw and cut, learn both stacks, then play.",
+  "name": "Demo practice: throwing, cutting and the stack",
+  "note": "A 90-minute practice built from the demo drills: warm up, throw and cut, run the stack, then play.",
   "items": [
     {
       "kind": "block",
@@ -13,36 +13,22 @@
     },
     {
       "kind": "drill",
-      "drill": "here:demo-go-to",
-      "name": "Go-to drill",
+      "drill": "here:cmwrz1eq5ghc8",
+      "name": "Angel",
       "minutes": 10,
       "note": ""
     },
     {
       "kind": "drill",
-      "drill": "here:demo-box",
-      "name": "Box drill",
+      "drill": "here:cmwqwh9cdhv51",
+      "name": "Angel - over",
       "minutes": 10,
       "note": ""
     },
     {
       "kind": "drill",
-      "drill": "here:demo-dump-swing",
-      "name": "Dump & swing off the sideline",
-      "minutes": 10,
-      "note": ""
-    },
-    {
-      "kind": "drill",
-      "drill": "here:demo-vert-stack",
-      "name": "Vertical stack: under & deep",
-      "minutes": 10,
-      "note": ""
-    },
-    {
-      "kind": "drill",
-      "drill": "here:demo-ho-stack",
-      "name": "Horizontal stack: under, deep, continue",
+      "drill": "here:cmwz5zvf1sg59",
+      "name": "ladder (continuation)",
       "minutes": 10,
       "note": ""
     },
@@ -53,10 +39,24 @@
       "note": ""
     },
     {
+      "kind": "drill",
+      "drill": "here:cmwthbx7na14j",
+      "name": "Iso (5)",
+      "minutes": 10,
+      "note": ""
+    },
+    {
+      "kind": "drill",
+      "drill": "here:cmwz65ntxpsoi",
+      "name": "Vertical stack: under & deep (copy)",
+      "minutes": 10,
+      "note": ""
+    },
+    {
       "kind": "block",
       "title": "Scrimmage",
       "minutes": 20,
-      "note": "Play 7 v 7; call one stack per point and try the plays from today."
+      "note": "Play 7 v 7 and use the vertical stack from today."
     }
   ],
   "createdAt": 1795737600000,

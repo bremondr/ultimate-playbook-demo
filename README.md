@@ -10,14 +10,14 @@ One file per drill in `drills/`, one file per practice plan in `plans/`, in the 
 
 | File | What it is |
 | --- | --- |
-| `drills/demo-vert-stack.json` | Vertical stack: under & deep |
-| `drills/demo-ho-stack.json` | Horizontal stack: under, deep, continue |
-| `drills/demo-dump-swing.json` | Dump & swing off the sideline |
-| `drills/demo-go-to.json` | Go-to drill |
-| `drills/demo-box.json` | Box drill |
+| `drills/cmwrz1eq5ghc8.json` | Angel |
+| `drills/cmwqwh9cdhv51.json` | Angel - over |
+| `drills/cmwz5zvf1sg59.json` | ladder (continuation) |
+| `drills/cmwthbx7na14j.json` | Iso (5) |
+| `drills/cmwz65ntxpsoi.json` | Vertical stack: under & deep (copy) |
 | `plans/demo-practice.json` | A 90-minute practice: warm-up, the five drills, a water break and a scrimmage |
 
-These were the app's built-in plays and drills until they moved here. A plan refers to drills in this repo as `here:<drill id>`.
+The drills are copies of the Sunset team's drills (`bremondr/ultimate-playbook-sunset`), with the same ids. A plan refers to drills in this repo as `here:<drill id>`.
 
 ## The index
 

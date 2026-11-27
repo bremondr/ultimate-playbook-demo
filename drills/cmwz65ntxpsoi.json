@@ -1,8 +1,8 @@
 {
   "type": "ultimate-playbook-drill",
   "version": 1,
-  "id": "demo-vert-stack",
-  "name": "Vertical stack: under & deep",
+  "id": "cmwz65ntxpsoi",
+  "name": "Vertical stack: under & deep (copy)",
   "kind": "Play",
   "summary": "Front of the stack cuts under to the open side, back of the stack goes deep into the space the stack kept clear.",
   "disc": "H1",
@@ -81,12 +81,13 @@
     {
       "id": "m1",
       "team": "D",
-      "follow": "H1",
-      "offset": [
-        1.89,
-        -2.03
-      ],
-      "lag": 0.12
+      "mark": {
+        "mode": "row",
+        "order": [
+          "H1"
+        ],
+        "force": "left"
+      }
     },
     {
       "id": "m2",
@@ -158,17 +159,18 @@
         "1": {
           "path": [
             54,
-            16.5,
-            46,
-            27.5
+            16,
+            47.5,
+            29
           ]
         }
       },
       "throw": {
         "from": "H1",
         "to": "1",
-        "type": "bent",
-        "curve": 0.12
+        "type": "over",
+        "curve": 0.1,
+        "grip": "hammer"
       }
     },
     {
@@ -178,22 +180,22 @@
       "moves": {
         "5": {
           "path": [
-            73,
-            20.5,
+            72,
+            13.5,
             89,
             28
           ]
         },
         "H2": {
           "path": [
-            42,
-            17
+            46,
+            8.5
           ]
         },
         "H1": {
           "path": [
-            44,
-            24
+            46.5,
+            20
           ]
         }
       },
@@ -201,36 +203,11 @@
         "from": "1",
         "to": "5",
         "type": "bent",
-        "curve": -0.16
+        "curve": 0.14,
+        "grip": "fh"
       }
-    },
-    {
-      "title": "Score, then crash",
-      "note": "The rest of the stack holds the lane clear until the huck is up, then crashes toward the end zone for a second look.",
-      "dur": null,
-      "moves": {
-        "2": {
-          "path": [
-            66,
-            22
-          ]
-        },
-        "3": {
-          "path": [
-            71,
-            21
-          ]
-        },
-        "4": {
-          "path": [
-            76,
-            20
-          ]
-        }
-      },
-      "throw": null
     }
   ],
-  "createdAt": 1795737600000,
-  "updatedAt": 1795737600000
+  "createdAt": 1795795302885,
+  "updatedAt": 1795795496139
 }

@@ -1,0 +1,233 @@
+{
+  "type": "ultimate-playbook-drill",
+  "version": 1,
+  "id": "cmwqwh9cdhv51",
+  "name": "Angel - over",
+  "kind": "Drill",
+  "summary": "",
+  "disc": "p3d18ks",
+  "field": "full",
+  "format": 7,
+  "force": "right",
+  "players": [
+    {
+      "id": "p42rwyp",
+      "team": "O",
+      "label": "1",
+      "at": [
+        51.5,
+        5
+      ]
+    },
+    {
+      "id": "pgloys0",
+      "team": "O",
+      "label": "2",
+      "at": [
+        55,
+        5
+      ]
+    },
+    {
+      "id": "pav6hfj",
+      "team": "O",
+      "label": "3",
+      "at": [
+        58.5,
+        5
+      ]
+    },
+    {
+      "id": "pe71uie",
+      "team": "O",
+      "label": "4",
+      "at": [
+        62,
+        5
+      ]
+    },
+    {
+      "id": "p4jei2m",
+      "team": "O",
+      "label": "5",
+      "at": [
+        51,
+        26
+      ]
+    },
+    {
+      "id": "p9l5t5r",
+      "team": "O",
+      "label": "6",
+      "at": [
+        54.5,
+        26
+      ]
+    },
+    {
+      "id": "phzxsjz",
+      "team": "O",
+      "label": "7",
+      "at": [
+        58,
+        26
+      ]
+    },
+    {
+      "id": "p3d18ks",
+      "team": "O",
+      "label": "8",
+      "at": [
+        62,
+        26
+      ]
+    },
+    {
+      "id": "pyx1ue7",
+      "team": "D",
+      "face": "angle",
+      "angle": 220,
+      "mark": {
+        "mode": "handler",
+        "order": [
+          "pe71uie",
+          "pav6hfj",
+          "pgloys0",
+          "p42rwyp"
+        ],
+        "force": "left"
+      }
+    },
+    {
+      "id": "p178jtd",
+      "team": "D",
+      "face": "angle",
+      "angle": 137,
+      "mark": {
+        "mode": "handler",
+        "order": [
+          "p3d18ks",
+          "phzxsjz",
+          "p9l5t5r",
+          "p4jei2m"
+        ],
+        "force": "right"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": "",
+      "note": "",
+      "dur": null,
+      "moves": {
+        "pe71uie": {
+          "path": [
+            74.5,
+            22.5,
+            74.5,
+            5.5
+          ]
+        }
+      },
+      "throw": {
+        "from": "p3d18ks",
+        "to": "pe71uie",
+        "type": "over",
+        "curve": -0.1,
+        "fake": "up",
+        "grip": "hammer"
+      }
+    },
+    {
+      "title": "",
+      "note": "",
+      "dur": null,
+      "moves": {
+        "p3d18ks": {
+          "path": [
+            62,
+            26
+          ]
+        },
+        "pe71uie": {
+          "path": [
+            71.5,
+            1.5,
+            57,
+            1.5,
+            49.5,
+            2,
+            48,
+            5
+          ]
+        }
+      },
+      "throw": {
+        "from": "pe71uie",
+        "to": "pav6hfj",
+        "type": "straight",
+        "curve": 0
+      }
+    },
+    {
+      "title": "",
+      "note": "Timing the throws correctly \nPlacing the throws in the correct space\nUsing the correct throw to go around defense",
+      "dur": null,
+      "moves": {
+        "phzxsjz": {
+          "path": [
+            58,
+            26
+          ]
+        },
+        "p3d18ks": {
+          "path": [
+            73.5,
+            7.5,
+            74.5,
+            25.5
+          ]
+        }
+      },
+      "throw": {
+        "from": "pav6hfj",
+        "to": "p3d18ks",
+        "type": "bent",
+        "curve": 0.14,
+        "fake": "up",
+        "grip": "blade"
+      }
+    },
+    {
+      "title": "",
+      "note": "",
+      "dur": null,
+      "moves": {
+        "pav6hfj": {
+          "path": [
+            58.5,
+            5
+          ]
+        },
+        "p3d18ks": {
+          "path": [
+            51,
+            31.5,
+            47.5,
+            26
+          ]
+        }
+      },
+      "throw": {
+        "from": "p3d18ks",
+        "to": "phzxsjz",
+        "type": "bent",
+        "curve": -0.14,
+        "grip": "bh"
+      }
+    }
+  ],
+  "createdAt": 1795295318413,
+  "updatedAt": 1795361688079
+}

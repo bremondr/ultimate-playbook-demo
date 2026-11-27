@@ -1,0 +1,262 @@
+{
+  "type": "ultimate-playbook-drill",
+  "version": 1,
+  "id": "cmwz5zvf1sg59",
+  "name": "ladder (continuation)",
+  "kind": "Drill",
+  "summary": "It trains good timing of cuts and throws.\nThe idea is that neither cutter nor the disc is waiting on each other at the catch point",
+  "disc": "pfo4wvk",
+  "field": "small",
+  "format": 7,
+  "force": "right",
+  "tags": [
+    "continuity",
+    "throwing"
+  ],
+  "players": [
+    {
+      "id": "pfo4wvk",
+      "team": "O",
+      "label": "1",
+      "at": [
+        62,
+        13
+      ]
+    },
+    {
+      "id": "p4gx23j",
+      "team": "O",
+      "label": "2",
+      "at": [
+        66.5,
+        13
+      ]
+    },
+    {
+      "id": "pvjglif",
+      "team": "O",
+      "label": "3",
+      "at": [
+        71,
+        13
+      ]
+    },
+    {
+      "id": "p3py35y",
+      "team": "O",
+      "label": "4",
+      "at": [
+        75,
+        13
+      ]
+    },
+    {
+      "id": "p1a1ap9",
+      "team": "O",
+      "label": "5",
+      "at": [
+        45,
+        0.5
+      ]
+    },
+    {
+      "id": "po92b3m",
+      "team": "O",
+      "label": "6",
+      "at": [
+        45,
+        2
+      ]
+    },
+    {
+      "id": "pxnovg0",
+      "team": "O",
+      "label": "7",
+      "at": [
+        45,
+        3.5
+      ]
+    },
+    {
+      "id": "pjyrxde",
+      "team": "O",
+      "label": "8",
+      "at": [
+        45,
+        5
+      ]
+    },
+    {
+      "id": "pyjvaje",
+      "team": "O",
+      "label": "9",
+      "at": [
+        31.5,
+        0.5
+      ]
+    },
+    {
+      "id": "pv7zrnh",
+      "team": "O",
+      "label": "10",
+      "at": [
+        31.5,
+        2
+      ]
+    },
+    {
+      "id": "pfb3cxz",
+      "team": "O",
+      "label": "11",
+      "at": [
+        31.5,
+        3.5
+      ]
+    },
+    {
+      "id": "p5om5qx",
+      "team": "O",
+      "label": "12",
+      "at": [
+        31.5,
+        5
+      ]
+    },
+    {
+      "id": "pp1zovm",
+      "team": "O",
+      "label": "13",
+      "at": [
+        17,
+        0.5
+      ]
+    },
+    {
+      "id": "pr7f56j",
+      "team": "O",
+      "label": "14",
+      "at": [
+        17,
+        2
+      ]
+    },
+    {
+      "id": "pzszq3n",
+      "team": "O",
+      "label": "15",
+      "at": [
+        17,
+        3.5
+      ]
+    },
+    {
+      "id": "pkfavww",
+      "team": "O",
+      "label": "16",
+      "at": [
+        17,
+        5
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "",
+      "note": "",
+      "dur": null,
+      "moves": {
+        "pjyrxde": {
+          "path": [
+            45.5,
+            21
+          ]
+        }
+      },
+      "throw": {
+        "from": "pfo4wvk",
+        "to": "pjyrxde",
+        "type": "bent",
+        "curve": -0.14,
+        "grip": "bh"
+      }
+    },
+    {
+      "title": "",
+      "note": "",
+      "dur": 4,
+      "moves": {
+        "p5om5qx": {
+          "path": [
+            31.5,
+            21
+          ]
+        },
+        "pjyrxde": {
+          "path": [
+            32.5,
+            0.5
+          ]
+        }
+      },
+      "throw": {
+        "from": "pjyrxde",
+        "to": "p5om5qx",
+        "type": "bent",
+        "curve": -0.14,
+        "grip": "bh"
+      }
+    },
+    {
+      "title": "",
+      "note": "",
+      "dur": 4,
+      "moves": {
+        "pkfavww": {
+          "path": [
+            17,
+            21.5
+          ]
+        },
+        "p5om5qx": {
+          "path": [
+            17.5,
+            0.5
+          ]
+        }
+      },
+      "throw": {
+        "from": "p5om5qx",
+        "to": "pkfavww",
+        "type": "bent",
+        "curve": -0.14,
+        "grip": "bh"
+      }
+    },
+    {
+      "title": "",
+      "note": "",
+      "dur": 4,
+      "moves": {
+        "pkfavww": {
+          "path": [
+            43,
+            24,
+            71.5,
+            24,
+            73.5,
+            14
+          ]
+        }
+      },
+      "throw": null,
+      "newDisc": {
+        "at": [
+          62,
+          13
+        ]
+      }
+    }
+  ],
+  "createdAt": 1795795032781,
+  "updatedAt": 1795795081266
+}
