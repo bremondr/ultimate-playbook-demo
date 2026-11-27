@@ -14,7 +14,7 @@ One file per drill in `drills/`, one file per practice plan in `plans/`, in the 
 | `drills/cmwqwh9cdhv51.json` | Angel - over |
 | `drills/cmwz5zvf1sg59.json` | ladder (continuation) |
 | `drills/cmwthbx7na14j.json` | Iso (5) |
-| `drills/cmwz65ntxpsoi.json` | Vertical stack: under & deep (copy) |
+| `drills/cmwz65ntxpsoi.json` | Vertical stack: under & deep |
 | `plans/demo-practice.json` | A 90-minute practice: warm-up, the five drills, a water break and a scrimmage |
 
 The drills are copies of the Sunset team's drills (`bremondr/ultimate-playbook-sunset`), with the same ids. A plan refers to drills in this repo as `here:<drill id>`.
