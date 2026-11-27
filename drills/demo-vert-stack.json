@@ -1,0 +1,236 @@
+{
+  "type": "ultimate-playbook-drill",
+  "version": 1,
+  "id": "demo-vert-stack",
+  "name": "Vertical stack: under & deep",
+  "kind": "Play",
+  "summary": "Front of the stack cuts under to the open side, back of the stack goes deep into the space the stack kept clear.",
+  "disc": "H1",
+  "field": "full",
+  "format": 7,
+  "force": "right",
+  "tags": [
+    "offense",
+    "vertical stack",
+    "cutting"
+  ],
+  "players": [
+    {
+      "id": "H1",
+      "team": "O",
+      "label": "H1",
+      "at": [
+        40,
+        22
+      ]
+    },
+    {
+      "id": "H2",
+      "team": "O",
+      "label": "H2",
+      "at": [
+        35,
+        14
+      ]
+    },
+    {
+      "id": "1",
+      "team": "O",
+      "label": "1",
+      "at": [
+        50,
+        18.5
+      ]
+    },
+    {
+      "id": "2",
+      "team": "O",
+      "label": "2",
+      "at": [
+        55,
+        18.5
+      ]
+    },
+    {
+      "id": "3",
+      "team": "O",
+      "label": "3",
+      "at": [
+        60,
+        18.5
+      ]
+    },
+    {
+      "id": "4",
+      "team": "O",
+      "label": "4",
+      "at": [
+        65,
+        18.5
+      ]
+    },
+    {
+      "id": "5",
+      "team": "O",
+      "label": "5",
+      "at": [
+        70,
+        18.5
+      ]
+    },
+    {
+      "id": "m1",
+      "team": "D",
+      "follow": "H1",
+      "offset": [
+        1.89,
+        -2.03
+      ],
+      "lag": 0.12
+    },
+    {
+      "id": "m2",
+      "team": "D",
+      "follow": "H2",
+      "offset": [
+        2.32,
+        1.31
+      ],
+      "lag": 0.3
+    },
+    {
+      "id": "d1",
+      "team": "D",
+      "follow": "1",
+      "offset": [
+        1.6,
+        -2.17
+      ],
+      "lag": 0.35
+    },
+    {
+      "id": "d2",
+      "team": "D",
+      "follow": "2",
+      "offset": [
+        1.6,
+        -2.17
+      ],
+      "lag": 0.35
+    },
+    {
+      "id": "d3",
+      "team": "D",
+      "follow": "3",
+      "offset": [
+        1.6,
+        -2.17
+      ],
+      "lag": 0.35
+    },
+    {
+      "id": "d4",
+      "team": "D",
+      "follow": "4",
+      "offset": [
+        1.6,
+        -2.17
+      ],
+      "lag": 0.35
+    },
+    {
+      "id": "d5",
+      "team": "D",
+      "follow": "5",
+      "offset": [
+        1.6,
+        -2.17
+      ],
+      "lag": 0.4
+    }
+  ],
+  "steps": [
+    {
+      "title": "Under cut from the front",
+      "note": "Cutter 1 jabs deep for two steps, plants, and cuts back toward the disc into the open side. H1 leads the cutter with a flick to space.",
+      "dur": null,
+      "moves": {
+        "1": {
+          "path": [
+            54,
+            16.5,
+            46,
+            27.5
+          ]
+        }
+      },
+      "throw": {
+        "from": "H1",
+        "to": "1",
+        "type": "bent",
+        "curve": 0.12
+      }
+    },
+    {
+      "title": "Deep cut from the back",
+      "note": "As soon as 1 turns upfield, 5 at the back of the stack attacks the deep open-side lane. H2 moves up as the reset; 1 puts it deep.",
+      "dur": null,
+      "moves": {
+        "5": {
+          "path": [
+            73,
+            20.5,
+            89,
+            28
+          ]
+        },
+        "H2": {
+          "path": [
+            42,
+            17
+          ]
+        },
+        "H1": {
+          "path": [
+            44,
+            24
+          ]
+        }
+      },
+      "throw": {
+        "from": "1",
+        "to": "5",
+        "type": "bent",
+        "curve": -0.16
+      }
+    },
+    {
+      "title": "Score, then crash",
+      "note": "The rest of the stack holds the lane clear until the huck is up, then crashes toward the end zone for a second look.",
+      "dur": null,
+      "moves": {
+        "2": {
+          "path": [
+            66,
+            22
+          ]
+        },
+        "3": {
+          "path": [
+            71,
+            21
+          ]
+        },
+        "4": {
+          "path": [
+            76,
+            20
+          ]
+        }
+      },
+      "throw": null
+    }
+  ],
+  "createdAt": 1795737600000,
+  "updatedAt": 1795737600000
+}

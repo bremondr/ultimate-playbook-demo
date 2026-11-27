@@ -1,0 +1,231 @@
+{
+  "type": "ultimate-playbook-drill",
+  "version": 1,
+  "id": "demo-ho-stack",
+  "name": "Horizontal stack: under, deep, continue",
+  "kind": "Play",
+  "summary": "Three handlers across the field, four cutters flat. An under cut opens a deep lane for the next cutter.",
+  "disc": "H1",
+  "field": "full",
+  "format": 7,
+  "force": "right",
+  "tags": [
+    "offense",
+    "horizontal stack",
+    "cutting"
+  ],
+  "players": [
+    {
+      "id": "H1",
+      "team": "O",
+      "label": "H1",
+      "at": [
+        38,
+        18.5
+      ]
+    },
+    {
+      "id": "H2",
+      "team": "O",
+      "label": "H2",
+      "at": [
+        36,
+        8
+      ]
+    },
+    {
+      "id": "H3",
+      "team": "O",
+      "label": "H3",
+      "at": [
+        36,
+        29
+      ]
+    },
+    {
+      "id": "1",
+      "team": "O",
+      "label": "1",
+      "at": [
+        56,
+        5
+      ]
+    },
+    {
+      "id": "2",
+      "team": "O",
+      "label": "2",
+      "at": [
+        56,
+        14
+      ]
+    },
+    {
+      "id": "3",
+      "team": "O",
+      "label": "3",
+      "at": [
+        56,
+        23
+      ]
+    },
+    {
+      "id": "4",
+      "team": "O",
+      "label": "4",
+      "at": [
+        56,
+        32
+      ]
+    },
+    {
+      "id": "m1",
+      "team": "D",
+      "follow": "H1",
+      "offset": [
+        1.89,
+        1.89
+      ],
+      "lag": 0.12
+    },
+    {
+      "id": "m2",
+      "team": "D",
+      "follow": "H2",
+      "offset": [
+        2.17,
+        1.45
+      ],
+      "lag": 0.3
+    },
+    {
+      "id": "m3",
+      "team": "D",
+      "follow": "H3",
+      "offset": [
+        2.17,
+        -1.45
+      ],
+      "lag": 0.3
+    },
+    {
+      "id": "d1",
+      "team": "D",
+      "follow": "1",
+      "offset": [
+        -2.17,
+        0.73
+      ],
+      "lag": 0.35
+    },
+    {
+      "id": "d2",
+      "team": "D",
+      "follow": "2",
+      "offset": [
+        -2.17,
+        0.73
+      ],
+      "lag": 0.35
+    },
+    {
+      "id": "d3",
+      "team": "D",
+      "follow": "3",
+      "offset": [
+        -2.17,
+        0.73
+      ],
+      "lag": 0.4
+    },
+    {
+      "id": "d4",
+      "team": "D",
+      "follow": "4",
+      "offset": [
+        -2.17,
+        -0.72
+      ],
+      "lag": 0.4
+    }
+  ],
+  "steps": [
+    {
+      "title": "Under cut into the lane",
+      "note": "Cutter 2 sells deep, then cuts under into the space between handlers and cutters. H1 hits the cut early.",
+      "dur": null,
+      "moves": {
+        "2": {
+          "path": [
+            61,
+            13.5,
+            47,
+            15
+          ]
+        }
+      },
+      "throw": {
+        "from": "H1",
+        "to": "2",
+        "type": "bent",
+        "curve": 0.1
+      }
+    },
+    {
+      "title": "Deep strike behind",
+      "note": "Cutter 3 attacks the space 2 just left. 1 and 4 widen to keep the lane open. 2 turns and puts it deep before the defense recovers.",
+      "dur": null,
+      "moves": {
+        "1": {
+          "path": [
+            61,
+            3.5
+          ]
+        },
+        "3": {
+          "path": [
+            58,
+            22,
+            80,
+            20
+          ]
+        },
+        "4": {
+          "path": [
+            61,
+            33.5
+          ]
+        }
+      },
+      "throw": {
+        "from": "2",
+        "to": "3",
+        "type": "bent",
+        "curve": 0.15
+      }
+    },
+    {
+      "title": "Continuation to the end zone",
+      "note": "4 keeps running the far lane. A short continuation throw finishes the point.",
+      "dur": null,
+      "moves": {
+        "4": {
+          "path": [
+            70,
+            32,
+            87,
+            28
+          ]
+        }
+      },
+      "throw": {
+        "from": "3",
+        "to": "4",
+        "type": "bent",
+        "curve": -0.1
+      }
+    }
+  ],
+  "createdAt": 1795737600000,
+  "updatedAt": 1795737600000
+}

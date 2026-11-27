@@ -1,0 +1,214 @@
+{
+  "type": "ultimate-playbook-drill",
+  "version": 1,
+  "id": "demo-box",
+  "name": "Box drill",
+  "kind": "Drill",
+  "summary": "Four cones in a 20 m square. The disc goes around the box: cut in from the next cone, catch, throw on, follow your throw.",
+  "disc": "A1",
+  "field": "full",
+  "format": 7,
+  "force": "right",
+  "tags": [
+    "throwing",
+    "cutting",
+    "continuity"
+  ],
+  "players": [
+    {
+      "id": "c-a",
+      "team": "cone",
+      "at": [
+        38,
+        28
+      ]
+    },
+    {
+      "id": "c-b",
+      "team": "cone",
+      "at": [
+        58,
+        28
+      ]
+    },
+    {
+      "id": "c-c",
+      "team": "cone",
+      "at": [
+        58,
+        9
+      ]
+    },
+    {
+      "id": "c-d",
+      "team": "cone",
+      "at": [
+        38,
+        9
+      ]
+    },
+    {
+      "id": "A1",
+      "team": "O",
+      "label": "A1",
+      "at": [
+        36,
+        30
+      ]
+    },
+    {
+      "id": "A2",
+      "team": "O",
+      "label": "A2",
+      "at": [
+        33.5,
+        32
+      ]
+    },
+    {
+      "id": "B",
+      "team": "O",
+      "label": "B",
+      "at": [
+        60,
+        30
+      ]
+    },
+    {
+      "id": "C",
+      "team": "O",
+      "label": "C",
+      "at": [
+        60,
+        7
+      ]
+    },
+    {
+      "id": "D",
+      "team": "O",
+      "label": "D",
+      "at": [
+        36,
+        7
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "A to B",
+      "note": "B jabs out, then cuts in toward the box. A throws to the cut and follows the throw to B’s cone. Next in line steps up at A.",
+      "dur": null,
+      "moves": {
+        "B": {
+          "path": [
+            62,
+            32,
+            55,
+            25
+          ]
+        },
+        "A1": {
+          "path": [
+            60,
+            30
+          ]
+        },
+        "A2": {
+          "path": [
+            36,
+            30
+          ]
+        }
+      },
+      "throw": {
+        "from": "A1",
+        "to": "B",
+        "type": "bent",
+        "curve": 0.1
+      }
+    },
+    {
+      "title": "B to C",
+      "note": "Same move from the next corner. Cut in, catch, throw on, follow.",
+      "dur": null,
+      "moves": {
+        "C": {
+          "path": [
+            62,
+            5,
+            55,
+            12
+          ]
+        },
+        "B": {
+          "path": [
+            60,
+            7
+          ]
+        }
+      },
+      "throw": {
+        "from": "B",
+        "to": "C",
+        "type": "bent",
+        "curve": 0.1
+      }
+    },
+    {
+      "title": "C to D",
+      "note": "Keep the cuts sharp: sell the jab outward so the in-cut creates separation.",
+      "dur": null,
+      "moves": {
+        "D": {
+          "path": [
+            34,
+            5,
+            41,
+            12
+          ]
+        },
+        "C": {
+          "path": [
+            36,
+            7
+          ]
+        }
+      },
+      "throw": {
+        "from": "C",
+        "to": "D",
+        "type": "bent",
+        "curve": 0.1
+      }
+    },
+    {
+      "title": "D to A",
+      "note": "Lap complete. Switch direction every few minutes so everyone practises both flick and backhand.",
+      "dur": null,
+      "moves": {
+        "A2": {
+          "path": [
+            34,
+            32,
+            41,
+            25
+          ]
+        },
+        "D": {
+          "path": [
+            36,
+            30
+          ]
+        }
+      },
+      "throw": {
+        "from": "D",
+        "to": "A2",
+        "type": "bent",
+        "curve": 0.1
+      }
+    }
+  ],
+  "createdAt": 1795737600000,
+  "updatedAt": 1795737600000
+}
